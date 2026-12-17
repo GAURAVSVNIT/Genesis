@@ -100,3 +100,8 @@ wandb/
 # Misc
 # ===============================
 tmp/
+
+# Never commit cloud keys or env dumps
+genecis-*.json
+*-key.json
+deploy_env.json

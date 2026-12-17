@@ -1,0 +1,9 @@
+# Keep secrets and local junk out of the image
+.env
+.env.*
+genecis-*.json
+service-account*.json
+*-key.json
+deploy_env.json
+.venv
+__pycache__
